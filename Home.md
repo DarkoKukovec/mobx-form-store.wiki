@@ -1,4 +1,4 @@
-Contents:
+**Contents:**
 * [Examples](examples)
 * [Usage](usage)
 * [Options](options)
