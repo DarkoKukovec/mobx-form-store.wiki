@@ -1,1 +1,3 @@
-Welcome to the mobx-form-store wiki!
+Contents:
+
+* [Example](example)
