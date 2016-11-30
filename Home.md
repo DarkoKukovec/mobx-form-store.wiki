@@ -1,2 +1,2 @@
 Contents:
-* [Examples](/examples)
+* [Examples](examples)
